@@ -1,4 +1,4 @@
-# The Well Team (in order of appearance :)
+# The Well Diggers and Builders / Копачите и Строителите на Бунари (in order of miracle :)
 
 ## Hjalmar
 **P.R., Finance**  
