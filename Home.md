@@ -1,6 +1,7 @@
 # Ayazmoto – The Well  
 # Аязмото – Бунарът
 
+- [team](well-diggers) - 
 - [Mission statement](Mission%20statement) – Мисия на проекта  
 - [Resonance Room](Resonance%20Room) – Резонансна зала  
 - [Resonance Room (HTML)](https://beauterre.github.io/The-well/resonance.html) – HTML версия  
