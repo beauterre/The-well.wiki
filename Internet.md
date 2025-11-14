@@ -48,3 +48,11 @@ The center emphasizes **quiet, focus, and safety**, while providing essential co
 
 - The center remains a **quiet, low-stimulation zone**, balancing **practicality, accessibility, and well-being**.  
 - Комплексът остава **тиха зона с ниска стимулация**, съчетавайки **практичност, достъпност и благосъстояние**.  
+
+> Note / Забележка:  
+> Participants **cannot stream movies or high-bandwidth content**.  
+> Участниците **не могат да стриймват филми или съдържание с висока консумация на трафик**.  
+>
+> Basic app usage, messaging, and work on local or low-bandwidth resources is **allowed and supported**.  
+> Основната употреба на приложения, съобщения и работа с локални или нискотрафикови ресурси е **разрешена и поддържана**.
+
