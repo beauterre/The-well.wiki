@@ -5,6 +5,16 @@ The center does **not operate for profit**, but ongoing costs must be met.
 
 ---
 
+## Initial Funding / Начално финансиране
+
+- An **initial sum** will cover the purchase of land and a **self-build dome**.  
+- **Начална сума** ще покрие закупуването на земя и **самостоятелно построен купол**.  
+
+- Construction will be supported by **workshop participants** and *Worldpackers*, a mobile charity group.  
+- Строителството ще се подпомага от **участниците в работилниците** и *Worldpackers*, мобилна благотворителна група.
+
+---
+
 ## Retreat Fees / Такси за ретрийт
 
 - Retreat participants pay a **set, low fee** to cover basic operational costs.  
