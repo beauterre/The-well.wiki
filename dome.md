@@ -19,8 +19,7 @@
 </tr>
 </table>
 
-
-The central dome at *The Well / Бунарът* will be a r6.6 3v **geodesic structure** provided as a **package by Sferika**, a Bulgarian local sphere-builder.  
+The central dome at *The Well / Бунарът* will be a r6.6 3v **geodesic structure** provided as a **package by Sferika**, a Bulgarian local sphere-builder and built by Worldpackers and other volunteers.  
 Централният купол на *Бунарът* ще бъде **геодезична конструкция**, предоставена като **пакет от Сферика**, български локален строител на сфери.  
 
 ---
@@ -57,3 +56,24 @@ The central dome at *The Well / Бунарът* will be a r6.6 3v **geodesic str
 - Future gallery/photos will illustrate **construction details and Sferika’s craftsmanship**.  
 - Бъдещи галерии/снимки ще илюстрират **детайли на конструкцията и майсторството на Сферика**.  
 
+---
+
+## Central Dome Volunteers / Доброволци за централния купол
+
+The central geodesic dome will be assembled with help from **Worldpackers**, a global platform connecting hosts with volunteers in exchange for accommodation and meals.  
+Централният геодезичен купол ще бъде сглобен с помощта на **Worldpackers**, глобална платформа, която свързва домакини с доброволци в замяна на настаняване и храна.  
+
+- **Who / Кой**: Motivated travelers interested in sustainability, community building, and learning hands-on skills.  
+  **Кой / Who**: Мотивирани пътешественици, интересуващи се от устойчивост, изграждане на общност и практически умения.  
+
+- **What / Какво**: Dome construction, site preparation, and permaculture projects.  
+  **Какво / What**: Строеж на купола, подготовка на терена и проекти в пермакултурната градина.  
+
+- **How / Как**: Volunteers commit a few hours per day in exchange for housing and meals. Clear instructions and safety guidance are provided.  
+  **Как / How**: Доброволците отделят няколко часа на ден в замяна на настаняване и храна. Предоставят се ясни инструкции и указания за безопасност.  
+
+- **Benefits / Ползи**: Learn geodesic construction, collaborate with a diverse team, and experience off-grid community living.  
+  **Ползи / Benefits**: Научаване на геодезично строителство, работа в разнообразен екип и преживяване на живот в автономна общност.  
+
+> Worldpackers helps ensure motivated and reliable volunteers while fostering a global exchange of skills and knowledge.  
+> Worldpackers гарантира ангажирани и надеждни доброволци, като насърчава глобален обмен на умения и знания.
