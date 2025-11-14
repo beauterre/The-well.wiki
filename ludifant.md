@@ -5,19 +5,24 @@
 
 ## Ludifant / Лудифант
 
+## Methodology of Ludifant / Методология на Лудифант
+
 1. **No absolute truth / Няма абсолютна истина**  
-   - One eye sees a different picture from another; the difference is depth.  
-   - A person sees something else than another; the difference is wisdom.  
-   - Един човек вижда различна картина от друг; разликата е дълбочина.  
-   - Един човек възприема нещо различно от друг; разликата е мъдрост.  
+   - One eye sees a different picture from another; the difference interpreted becomes depth.  
+   - A person sees something different from another; the difference interpreted becomes wisdom.  
+   - Един човек вижда различна картина от друг; разликата, интерпретирана, става дълбочина.  
+   - Един човек възприема нещо различно от друг; разликата, интерпретирана, става мъдрост.  
 
 2. **The logical attitude: Gratitude, Attention, Gentleness (TAG) / Логично отношение: Благодарност, Внимание, Нежност (TAG)**  
    - Once you understand, the natural way to engage with life is:  
      - Gratitude / Благодарност  
      - Attention / Внимание  
      - Gentleness / Нежност  
-   - TAG comes from the Hindu phrase *tat tvam asi* — “You are it.”  
-   - TAG произлиза от хиндуистката фраза *tat tvam asi* — „Ти си това“.  
+   - TAG comes from the Hindu phrase *tat tvam asi* — “You are it.” In English, TAG is also used in the game of TAG (TAG, you are it!).  
+   - TAG произлиза от хиндуистката фраза *tat tvam asi* — „Ти си това“. В английския език TAG се използва и в играта на догони („TAG, ти си!“).  
+
+> In Dutch, it can be phrased as: *Jij bent DAT* — DAT, Dankbaar, Attent en Teder.  
+> На български все още няма утвърден еквивалент за това.
 
 3. **Understanding comes from silence / Разбирането идва от тишина**  
    - Not meditation, not prayer — nobody owns silence.  
