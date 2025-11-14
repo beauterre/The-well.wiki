@@ -7,7 +7,7 @@
 - [Resonance Room (HTML) / Резонансна зала (HTML)](https://beauterre.github.io/The-well/resonance.html)  
  [Warkatower – AIRWELL / Кула-работилница – Въздушен бунар](Warkatower%20%E2%80%93%20AIRWELL)  
 - [Wall / Стена](Wall)  
-- [Bells / Камбани](Bells)
+- [Bells / Камбани](bells)
 - [SuperAdobe Domes / Куполи от супер-адобе](SuperAdobe%20Domes)  
 - [Workshops / Работилници](Workshops)  
 - [Transportation / Транспорт](Transportation)  
