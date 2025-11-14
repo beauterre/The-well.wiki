@@ -5,7 +5,7 @@
 
 ## Ludifant / Лудифант
 
-## Methodology of Ludifant / Методология на Лудифант
+## Non-Methodology of Ludifant / Неметодология на Лудифант
 
 1. **No absolute truth / Няма абсолютна истина**  
    - One eye sees a different picture from another; the difference interpreted becomes depth.  
