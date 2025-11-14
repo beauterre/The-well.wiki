@@ -1,8 +1,8 @@
 # Central Geodesic Dome / Централен Геодезичен Купол
 
-| ![Dome 1](https://beauterre.github.io/The-well/sferika-dome1.jpg) | ![Dome 2](https://beauterre.github.io/The-well/sferika-dome2.jpg) | ![Dome 3](https://beauterre.github.io/The-well/sferika-dome3.jpg) | ![Dome 4](https://beauterre.github.io/The-well/sferika-dome4.jpg) | ![Dome 5](https://beauterre.github.io/The-well/sferika-dome5.jpg) | ![Dome 6](https://beauterre.github.io/The-well/sferika-dome6.jpg) |
+| ![Dome 1](https://beauterre.github.io/The-well/sferika-dome1.png) | ![Dome 2](https://beauterre.github.io/The-well/sferika-dome2.png) | ![Dome 3](https://beauterre.github.io/The-well/sferika-dome3.png) | ![Dome 4](https://beauterre.github.io/The-well/sferika-dome4.png) | ![Dome 5](https://beauterre.github.io/The-well/sferika-dome5.png) | ![Dome 6](https://beauterre.github.io/The-well/sferika-dome6.png) |
 |---|---|---|---|---|---|
-| ![Dome 7](https://beauterre.github.io/The-well/sferika-dome7.jpg) | ![Dome 8](https://beauterre.github.io/The-well/sferika-dome8.jpg) | ![Dome 9](https://beauterre.github.io/The-well/sferika-dome9.jpg) | ![Dome 10](https://beauterre.github.io/The-well/sferika-dome10.jpg) | ![Dome 11](https://beauterre.github.io/The-well/sferika-dome11.jpg) | ![Dome 12](https://beauterre.github.io/The-well/sferika-dome12.jpg) |
+| ![Dome 7](https://beauterre.github.io/The-well/sferika-dome7.png) | ![Dome 8](https://beauterre.github.io/The-well/sferika-dome8.png) | ![Dome 9](https://beauterre.github.io/The-well/sferika-dome9.png) | ![Dome 10](https://beauterre.github.io/The-well/sferika-dome10.png) | ![Dome 11](https://beauterre.github.io/The-well/sferika-dome11.png) | ![Dome 12](https://beauterre.github.io/The-well/sferika-dome12.png) |
 
 
 The central dome at *The Well / Бунарът* will be a **geodesic structure** provided as a **package by Sferika**, a Bulgarian local sphere-builder.  
