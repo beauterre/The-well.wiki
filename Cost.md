@@ -30,7 +30,8 @@ The center does **not operate for profit**, but ongoing costs must be met.
 - Each participant is encouraged to **bring a gift** to support the center’s charity and enhance self-sustainability.  
 - Всеки участник се насърчава да **донесе дар**, за да подпомогне благотворителността на центъра и да увеличи самоподдържането.  
 
-- **Voluntary donations** are welcome in addition to retreat fees.  
+- **Voluntary [Donations / Дарения](https://beauterre.github.io/The-well/donations.html)** are welcome in addition to retreat fees.  
+
 - **Доброволни приноси** са добре дошли в допълнение към таксите за ретрийт.  
 
 - Workshop providers may contribute a **voluntary percentage of their trade** at the center.  
