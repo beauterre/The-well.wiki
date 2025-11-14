@@ -3,6 +3,29 @@
 
 ---
 
+## Ludifant / Лудифант
+
+1. **No absolute truth / Няма абсолютна истина**  
+   - One eye sees a different picture from another; the difference is depth.  
+   - A person sees something else than another; the difference is wisdom.  
+   - Един човек вижда различна картина от друг; разликата е дълбочина.  
+   - Един човек възприема нещо различно от друг; разликата е мъдрост.  
+
+2. **The logical attitude: Gratitude, Attention, Gentleness (TAG) / Логично отношение: Благодарност, Внимание, Нежност (TAG)**  
+   - Once you understand, the natural way to engage with life is:  
+     - Gratitude / Благодарност  
+     - Attention / Внимание  
+     - Gentleness / Нежност  
+   - TAG comes from the Hindu phrase *tat tvam asi* — “You are it.”  
+   - TAG произлиза от хиндуистката фраза *tat tvam asi* — „Ти си това“.  
+
+3. **Understanding comes from silence / Разбирането идва от тишина**  
+   - Not meditation, not prayer — nobody owns silence.  
+   - There is **outside silence** and **inside silence**, both necessary.  
+   - Не медитация, не молитва — никой не притежава тишината.  
+   - Съществува **външна тишина** и **вътрешна тишина**, и двете са необходими.
+
+
 ## Why? / Защо?
 
 There was a profound experience in 2022.  
