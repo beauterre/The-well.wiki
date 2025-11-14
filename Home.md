@@ -1,11 +1,14 @@
 # Ayazmoto – The Well / Аязмото – Бунарът
 
 - [Team / Екип](well-diggers)  
+- [Cost / Разходи](Cost)  
+- [Location / Местоположение](location)  
+- [Dome / Купол](dome)
 - ["路迪凡特" (lù dí fán tè / Лудифант)](ludifant)  
 - [Mission Statement / Мисия на проекта](Mission%20statement)  
 - [Resonance Room / Резонансна зала](Resonance%20Room)  
 - [Resonance Room (HTML) / Резонансна зала (HTML)](https://beauterre.github.io/The-well/resonance.html)  
- [Warkatower – AIRWELL / Кула-работилница – Въздушен бунар](Warkatower%20%E2%80%93%20AIRWELL)  
+- [Warkatower – AIRWELL / Кула-работилница – Въздушен бунар](Warkatower%20%E2%80%93%20AIRWELL)  
 - [Wall / Стена](Wall)  
 - [Bells / Камбани](bells)
 - [SuperAdobe Domes / Куполи от супер-адобе](SuperAdobe%20Domes)  
