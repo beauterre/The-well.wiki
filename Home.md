@@ -13,6 +13,6 @@
 - [Transportation / Транспорт](Transportation)  
 - [Trade / Търговия](Trade)  
 - [Bibliothek / Библиотека](Bibliothek)  
-- [Cost / Разходи](Cost)
-- security
-- Local AI
+- [Cost / Разходи](Cost)  
+- [Security / Сигурност](Security)  
+- [Local AI / Локален AI](Local%20AI)
