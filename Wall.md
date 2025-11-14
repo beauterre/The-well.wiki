@@ -18,8 +18,8 @@ Each shelter will contain emergency rations, clean water, a bed, and a fireplace
 The doors are **lockable from the inside only**. Anybody can stay one night, no questions asked.  
 Вратите могат да се заключват само отвътре. Всеки може да пренощува там една нощ, без въпроси.  
 
-A security camera will continuously monitor the inside, and **AI face recognition** will prevent misuse.  
-Сигурностна камера ще наблюдава непрекъснато вътрешността, а **ИИ разпознаване на лица** ще предотвратява злоупотреби.  
+A security camera will continuously monitor the inside, and **local AI face recognition** will prevent misuse.  
+Сигурностна камера ще наблюдава непрекъснато вътрешността, а **локално ИИ разпознаване на лица** ще предотвратява злоупотреби.  
 
 The rest of the recording is private. Rules are made clear in several languages and with audio recordings.  
 Останалата част от записите е частна. Правилата са ясно изложени на няколко езика и с аудио записи.
