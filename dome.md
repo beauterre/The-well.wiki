@@ -19,61 +19,72 @@
 </tr>
 </table>
 
-The central dome at *The Well / Бунарът* will be a r6.6 3v **geodesic structure** provided as a **package by Sferika**, a Bulgarian local sphere-builder and built by Worldpackers and other volunteers.  
-Централният купол на *Бунарът* ще бъде **геодезична конструкция**, предоставена като **пакет от Сферика**, български локален строител на сфери.  
+The central dome at *The Well / Бунарът* will be a **double geodesic structure**:  
+an **inner r6.6 m 3V dome** provided as a **package by Sferika**, enclosed within an **outer protective dome** for insulation and climate control. Construction will be carried out by Worldpackers and local volunteers.  
+Централният купол на *Бунарът* ще бъде **двойна геодезична конструкция**:  
+**вътрешен 3V купол с радиус 6,6 м**, предоставен като **пакет от Сферика**, обхванат от **външен защитен купол** за изолация и климатичен контрол. Строежът ще се осъществи от Worldpackers и местни доброволци.
 
 ---
 
 ## Design and Structure / Дизайн и конструкция
 
-- **Geodesic shape** provides structural stability and maximizes interior space.  
-- **Геодезична форма** осигурява структурна стабилност и максимизира вътрешното пространство.  
+- **Double-dome system**: inner functional dome + outer climatic shell.  
+- **Двоен купол**: вътрешен функционален купол + външен климатичен корпус.
 
-- The **only window is at the apex**, creating a moving “eye” similar to a natural sundial.  
-- **Единствената прозоречна отвора е на върха**, създавайки движещо се „око“, подобно на естествен слънчев часовник.  
+- **Air gap insulation** between domes reduces heat gain in sunny Bulgaria and stabilizes winter temperatures.  
+- **Въздушната междина** между куполите намалява нагряването през лятото и стабилизира температурата през зимата.
 
-- The dome promotes **natural convection**, keeping the interior cool in warm weather.  
-- Куполът насърчава **естествената конвекция**, поддържайки вътрешността прохладна през топло време.  
+- **Cross-connections** structurally tie the two domes together, adding rigidity and enabling safe maintenance access.  
+- **Кръстосани връзки** свързват двата купола, увеличавайки стабилността и позволявайки безопасен достъп за поддръжка.
 
-- **Acoustic optimization**: the dome is tuned to a specific base frequency (G#1), creating a ground tone used in **Bulgarian healing singing** and inspired by the work of **Hildegard von Bingen**.  
-- **Акустична оптимизация**: куполът е настроен на конкретна базова честота (G#1), създавайки тон на основата, използван в **българското лечебно пеене** и вдъхновен от работата на **Хилдегард фон Бинген**.  
+- **Geodesic shape** provides stability and maximizes interior volume.  
+- **Геодезичната форма** осигурява стабилност и максимален вътрешен обем.
 
-- **Central raised platform**: provides the optimal position for experiencing acoustics and resonance.  
-- **Централна повдигната платформа**: осигурява оптимална позиция за възприемане на акустиката и резонанса.  
+- The **only window is at the apex**, acting as a moving “eye” and natural sundial.  
+- **Единственият отвор е на върха**, действащ като движещо се „око“ и естествен слънчев часовник.
+
+- Natural **convection cooling** through apex ventilation.  
+- Естествено **охлаждане чрез конвекция** през върха.
+
+- **Acoustic optimization**: the inner dome is tuned to a base frequency (G#1), supporting resonance work and Bulgarian healing singing.  
+- **Акустична оптимизация**: вътрешният купол е настроен на базова честота (G#1), подпомагаща резонанс и лечебно пеене.
+
+- **Central raised platform** for optimal acoustic perception.  
+- **Централна повдигната платформа** за оптимално акустично възприятие.
 
 - **Climate control features**:  
-  - Open apex window for convection and ventilation / Отвор на върха за конвекция и вентилация  
-  - Integration with thermal masses, walls, and surrounding landscape / Интеграция с термални маси, стени и околния пейзаж  
-  - Optional use of sand battery heat and cooled water systems / Опционално използване на топлинна батерия от пясък и охладени водни системи  
+  - Openable apex for convection / Отвор на върха за конвекция  
+  - Thermal mass integration / Интеграция с топлинни маси  
+  - Optional sand-battery and cooled-water systems / Възможност за пясъчна батерия и системи с охладена вода
 
 ---
 
 ## Additional Features / Допълнителни характеристики
 
-- Dome serves as a **central hub** for meditation, resonance, and communal gatherings.  
-- Куполът служи като **централно пространство** за медитация, резонанс и общностни събирания.  
+- The dome acts as a **central hub** for meditation, resonance, workshops, and gatherings.  
+- Куполът служи като **централно пространство** за медитация, резонанс, работилници и събирания.
 
-- Future gallery/photos will illustrate **construction details and Sferika’s craftsmanship**.  
-- Бъдещи галерии/снимки ще илюстрират **детайли на конструкцията и майсторството на Сферика**.  
+- Future galleries will show more **construction details and Sferika’s craftsmanship**.  
+- Бъдещи галерии ще покажат **детайли от конструкцията и майсторството на Сферика**.
 
 ---
 
 ## Central Dome Volunteers / Доброволци за централния купол
 
-The central geodesic dome will be assembled with help from **Worldpackers**, a global platform connecting hosts with volunteers in exchange for accommodation and meals.  
-Централният геодезичен купол ще бъде сглобен с помощта на **Worldpackers**, глобална платформа, която свързва домакини с доброволци в замяна на настаняване и храна.  
+The project will be built with help from **Worldpackers**, a global platform connecting hosts with volunteers who exchange their work for accommodation and meals.  
+Проектът ще бъде изграден с помощта на **Worldpackers**, глобална платформа, която свързва домакини с доброволци в замяна на работа, настаняване и храна.
 
-- **Who / Кой**: Motivated travelers interested in sustainability, community building, and learning hands-on skills.  
-  **Кой / Who**: Мотивирани пътешественици, интересуващи се от устойчивост, изграждане на общност и практически умения.  
+- **Who / Кой**: Travelers interested in sustainability, construction, and community building.  
+  **Кой / Who**: Пътешественици, интересуващи се от устойчивост, строителство и изграждане на общност.
 
-- **What / Какво**: Dome construction, site preparation, and permaculture projects.  
-  **Какво / What**: Строеж на купола, подготовка на терена и проекти в пермакултурната градина.  
+- **What / Какво**: Dome assembly, site prep, and permaculture tasks.  
+  **Какво / What**: Сглобяване на купола, подготовка на терена и пермакултурни дейности.
 
-- **How / Как**: Volunteers commit a few hours per day in exchange for housing and meals. Clear instructions and safety guidance are provided.  
-  **Как / How**: Доброволците отделят няколко часа на ден в замяна на настаняване и храна. Предоставят се ясни инструкции и указания за безопасност.  
+- **How / Как**: A few hours of work per day; clear instructions and safety guidance provided.  
+  **Как / How**: Няколко часа работа на ден; предоставени инструкции и насоки за безопасност.
 
-- **Benefits / Ползи**: Learn geodesic construction, collaborate with a diverse team, and experience off-grid community living.  
-  **Ползи / Benefits**: Научаване на геодезично строителство, работа в разнообразен екип и преживяване на живот в автономна общност.  
+- **Benefits / Ползи**: Learn geodesic construction, collaborate, and experience off-grid community life.  
+  **Ползи / Benefits**: Научаване на геодезично строителство, работа в екип и преживяване на автономен общностен живот.
 
-> Worldpackers helps ensure motivated and reliable volunteers while fostering a global exchange of skills and knowledge.  
-> Worldpackers гарантира ангажирани и надеждни доброволци, като насърчава глобален обмен на умения и знания.
+> Worldpackers helps ensure motivated, reliable volunteers and a productive cultural exchange.  
+> Worldpackers осигурява мотивирани, надеждни доброволци и продуктивен културен обмен.
