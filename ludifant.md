@@ -7,46 +7,43 @@
 
 ## Non-Methodology of Ludifant / Неметодология на Лудифант
 
-1. **No absolute truth / Няма абсолютна истина**  
-   - One eye sees a different picture from another; the difference interpreted becomes depth.  
-   - A person sees something different from another; the difference interpreted becomes wisdom.  
-   - Един човек вижда различна картина от друг; разликата, интерпретирана, става дълбочина.  
-   - Един човек възприема нещо различно от друг; разликата, интерпретирана, става мъдрост.  
-
-2. **The logical attitude: Thankfulness, Attention, Gentleness (TAG) / Логично отношение: Благодарност, Внимание, Нежност (TAG)**  
-   - Once you understand, the natural way to engage with life is:  
-     - Thankfulness / Благодарност  
-     - Attention / Внимание  
-     - Gentleness / Нежност  
-   - TAG plays with the Hindu/Yogic phrase *tat tvam asi* — “You are it.” In English, TAG is also used in the game of TAG (TAG, you are it!).  
-   - TAG произлиза от хиндуистката фраза *tat tvam asi* — „Ти си това“. В английския език TAG се използва и в играта на догони („TAG, ти си!“).  
-
-> In Dutch, it can be phrased as: *Jij bent DAT* — DAT, Dankbaar, Attent en Teder.  
-> На български все още няма утвърден еквивалент за това.
-
-3. **Understanding comes from silence / Разбирането идва от тишина**  
-   - Not meditation, not prayer — nobody owns silence.  
-   - There is **outside silence** and **inside silence**, both necessary.  
-   - Не медитация, не молитва — никой не притежава тишината.  
-   - Съществува **външна тишина** и **вътрешна тишина**, и двете са необходими.
-
-
-## Clarification / Изяснение
-
 Ludifant is **not Hinduism, Buddhism, or any religion** — although there are similarities in phrasing or concepts.  
 Лудифант **не е хиндуизъм, будизъм или каквато и да е религия** — въпреки че има прилики в изразите или концепциите.  
 
 It is also **not a method**, because it contains no absolute truth.  
 Също така **не е метод**, защото не съдържа абсолютна истина.  
 
-Ludifant **does not conflict with science**, but it does not accept the view that science — quantification, determination, and strategy — is the **only valid way to understand the world**.  
-Лудифант **не противоречи на науката**, но не приема възгледа, че науката — количествено измерване, определяне и стратегии — е **единственият валиден начин да се гледа на света**.  
+It is simply the insight that all contrast is made by the brain — all strategy is made by the brain, all objects, events, and processes live in the brain, and everybody has their own unique copy.  
+Това е просто прозрението, че всички контрасти се създават от мозъка — всички стратегии се създават от мозъка, всички обекти, събития и процеси съществуват в мозъка и всеки има свое уникално копие.
 
-Participants may **agree with many ideas from different religions or scientific approaches**, as long as there is **no requirement to believe, evangelize, or defend them**.  
-Участниците могат да **съгласуват с много идеи от различни религии или научни подходи**, стига да няма **задължение да вярват, проповядват или защитават** тези идеи.  
+We may agree with many ideas from different religions or scientific approaches, but **there is no requirement to believe, defend, or evangelize any of them**.  
+Можем да съгласуваме много идеи от различни религии или научни подходи, но **няма задължение да се вярва, защитава или проповядва някоя от тях**.  
 
-> The focus is on **observation, understanding, and personal engagement**, not on dogma, spiritual authority, or exclusive scientific paradigms.  
-> Фокусът е върху **наблюдение, разбиране и лично ангажиране**, а не върху догма, духовна власт или изключителни научни парадигми.
+1. **No absolute truth / Няма абсолютна истина**  
+   - One eye sees a different picture from another; the difference interpreted becomes depth.  
+   - A person sees something different from another; the difference interpreted becomes wisdom.  
+   - Един човек вижда различна картина от друг; разликата, интерпретирана, става дълбочина.  
+   - Един човек възприема нещо различно от друг; разликата, интерпретирана, става мъдрост.  
+
+2. **The logical attitude: Gratitude, Attention, Gentleness (TAG) / Логично отношение: Благодарност, Внимание, Нежност (TAG)**  
+     Once deeply understood, the only remaining natural way to engage with life is:  
+     След като се разбере дълбоко, единственият останал естествен начин за взаимодействие с живота е:
+     - Gratitude / Благодарност  
+     - Attention / Внимание  
+     - Gentleness / Нежност  
+   - TAG comes from the Hindu phrase *tat tvam asi* — “You are it.” In English, TAG is also used in the game of TAG (TAG, you are it!).  
+   - TAG произлиза от хиндуистката фраза *tat tvam asi* — „Ти си това“. В английския език TAG се използва и в играта на догони („TAG, ти си!“).  
+   - In Dutch, it can be phrased as: *Jij bent DAT* — DAT, Dankbaar, Attent en Teder.  
+   - На български все още няма утвърден еквивалент за това.  
+
+3. **Understanding comes from silence / Разбирането идва от тишина**  
+   - Not meditation, not prayer — nobody owns silence.  
+   - There is **outside silence** and **inside silence**, both necessary.  
+   - Не медитация, не молитва — никой не притежава тишината.  
+   - Съществува **външна тишина** и **вътрешна тишина**, и двете са необходими.  
+
+> Truth is not a goal, but a direction.  
+> Истината не е цел, а посока.
 
 
 ## Why? / Защо?
