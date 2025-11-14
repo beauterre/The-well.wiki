@@ -12,5 +12,4 @@
 - [Transportation / Транспорт](Transportation)  
 - [Trade / Търговия](Trade)  
 - [Bibliothek / Библиотека](Bibliothek)  
-- [Resonance / Резонанс](Resonance)  
 - [Cost / Разходи](Cost)
