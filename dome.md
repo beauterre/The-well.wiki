@@ -20,7 +20,7 @@
 </table>
 
 
-The central dome at *The Well / Бунарът* will be a **geodesic structure** provided as a **package by Sferika**, a Bulgarian local sphere-builder.  
+The central dome at *The Well / Бунарът* will be a r6.6 3v **geodesic structure** provided as a **package by Sferika**, a Bulgarian local sphere-builder.  
 Централният купол на *Бунарът* ще бъде **геодезична конструкция**, предоставена като **пакет от Сферика**, български локален строител на сфери.  
 
 ---
