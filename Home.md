@@ -22,6 +22,9 @@
 - [Bibliothek / Библиотека](Bibliothek)  
 - [Security / Сигурност](Security)  
 - [Local AI, internet, intranet and WIFI / Локален AI, интернет, интранет и Wi-Fi](Internet)  
+- [Permaculture & Foodforest / Пермакултура и хранителна гора](permaculture)  
+- [Energy / Енергия](energy)  
+- [Storage / Съхранение](storage)  
 
 ## Activities / Дейности
 - [Workshops / Работилници](Workshops)  
