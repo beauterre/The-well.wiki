@@ -1,17 +1,16 @@
-# Ayazmoto – The Well  
-# Аязмото – Бунарът
+# Ayazmoto – The Well / Аязмото – Бунарът
 
-- [team](well-diggers) - 
-- ["路迪凡特" (lù dí fán tè)](ludifant).
-- [Mission statement](Mission%20statement) – Мисия на проекта  
-- [Resonance Room](Resonance%20Room) – Резонансна зала  
-- [Resonance Room (HTML)](https://beauterre.github.io/The-well/resonance.html) – HTML версия  
-- [Warkatower – AIRWELL](Warkatower%20%E2%80%93%20AIRWELL) – Кула-работилница – Въздушен бунар  
-- [Wall](Wall) – Стена  
-- [SuperAdobe Domes](SuperAdobe%20Domes) – Куполи от супер-адобе  
-- [Workshops](Workshops) – Работилници  
-- [Transportation](Transportation) – Транспорт  
-- [Trade](Trade) – Търговия  
-- [Bibliothek](Bibliothek) – Библиотека  
-- [Resonance](Resonance) – Резонанс  
-- [Cost](Cost) – Разходи
+- [Team / Екип](well-diggers)  
+- ["路迪凡特" (lù dí fán tè / Лудифант)](ludifant)  
+- [Mission Statement / Мисия на проекта](Mission%20statement)  
+- [Resonance Room / Резонансна зала](Resonance%20Room)  
+- [Resonance Room (HTML) / Резонансна зала (HTML)](https://beauterre.github.io/The-well/resonance.html)  
+- [Warkatower – AIRWELL / Кула-работилница – Въздушен бунар](Warkatower%20%E2%80%93%20AIRWELL)  
+- [Wall / Стена](Wall)  
+- [SuperAdobe Domes / Куполи от супер-адобе](SuperAdobe%20Domes)  
+- [Workshops / Работилници](Workshops)  
+- [Transportation / Транспорт](Transportation)  
+- [Trade / Търговия](Trade)  
+- [Bibliothek / Библиотека](Bibliothek)  
+- [Resonance / Резонанс](Resonance)  
+- [Cost / Разходи](Cost)
