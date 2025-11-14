@@ -1,8 +1,23 @@
 # Central Geodesic Dome / Централен Геодезичен Купол
 
-| ![Dome 1](https://beauterre.github.io/The-well/sferika-dome1.png) | ![Dome 2](https://beauterre.github.io/The-well/sferika-dome2.png) | ![Dome 3](https://beauterre.github.io/The-well/sferika-dome3.png) | ![Dome 4](https://beauterre.github.io/The-well/sferika-dome4.png) | ![Dome 5](https://beauterre.github.io/The-well/sferika-dome5.png) | ![Dome 6](https://beauterre.github.io/The-well/sferika-dome6.png) |
-|---|---|---|---|---|---|
-| ![Dome 7](https://beauterre.github.io/The-well/sferika-dome7.png) | ![Dome 8](https://beauterre.github.io/The-well/sferika-dome8.png) | ![Dome 9](https://beauterre.github.io/The-well/dome-materials.jpg) | ![Dome 10](https://beauterre.github.io/The-well/sferika-dome10.png) | ![Dome 11](https://beauterre.github.io/The-well/sferika-dome11.png) | ![Dome 12](https://beauterre.github.io/The-well/3vdome.jpg) |
+<table>
+<tr>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome1.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome2.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome3.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome4.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome5.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome6.png" width="150"></td>
+</tr>
+<tr>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome7.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome8.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/dome-materials.jpg" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome10.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/sferika-dome11.png" width="150"></td>
+  <td><img src="https://beauterre.github.io/The-well/3vdome.jpg" width="150"></td>
+</tr>
+</table>
 
 
 The central dome at *The Well / Бунарът* will be a **geodesic structure** provided as a **package by Sferika**, a Bulgarian local sphere-builder.  
