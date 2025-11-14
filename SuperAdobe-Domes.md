@@ -1,5 +1,15 @@
 # SuperAdobe Domes / Куполи от Суперадобе
 
+| Step 1 / Стъпка 1 | Step 2 / Стъпка 2 |
+|------------------|------------------|
+| ![SuperAdobe Step 1](https://beauterre.github.io/The-well/superadobe1.jpg) | ![SuperAdobe Step 2](https://beauterre.github.io/The-well/superadobe2.jpg) |
+
+1. **Burlap sacks are filled with earth and cement (ratio dependent on clay content, see beneath) and stacked with barbed wire in between. / Чувалите от юта се пълнят с пръст и цимент (съотношението зависи от съдържанието на глина, виж по-долу) и се подреждат с бодлива тел между тях.**  
+2. **An adobe finish makes the construction pleasant to look at. / Завършекът с адобе прави конструкцията приятна за гледане. Doors are color coded / Вратите са оцветени по код.**
+
+> The building of the domes will be a workshop in the retreat.  
+> Строежът на куполите ще бъде част от работилница в ретрийта.
+
 SuperAdobe is an earth-building technique using **barbed wire and burlap sacks** filled with soil to create durable, dome-shaped structures.  
 Суперадобе е техника за строителство с пръст, използваща **бодлива тел и чували от юта**, пълни с почва, за създаване на здрави куполообразни конструкции.
 
