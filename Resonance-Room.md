@@ -1,6 +1,6 @@
 # Resonance Room / Резонансна зала
 
-![Resonance Room](https://beauterre.github.io/The-well/resonance.jpg)
+![Resonance Room](https://beauterre.github.io/The-well/resonance2.jpg)
 
 The central (larger) dome is structured like the Pantheon in Rome, open at the top, the only window. This creates a **traveling eye**, like a natural sundial, and also helps keep the interior cool through convection.  
 Централният (по-голям) купол е конструиран като Пантеона в Рим, отворен отгоре, единствен прозорец. Това създава **пътешествуващо око**, като естествен слънчев часовник, и също помага за охлаждане на интериора чрез конвекция.
