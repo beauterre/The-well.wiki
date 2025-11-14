@@ -20,4 +20,4 @@
 - [wiki: Free Wellness Apps / Безплатни уелнес приложения](apps)
 - [link: Free Wellness Apps / Безплатни уелнес приложения](https://beauterre.github.io/The-well/getBetterForFree/)
 - [Security / Сигурност](Security)  
-- [Local AI / Локален AI](Local%20AI)
+- [Local AI, internet, intranet and WIFI / Локален AI, интернет, интранет и Wi-Fi](Internet)
