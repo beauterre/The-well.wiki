@@ -31,6 +31,24 @@
    - Съществува **външна тишина** и **вътрешна тишина**, и двете са необходими.
 
 
+## Clarification / Изяснение
+
+Ludifant is **not Hinduism, Buddhism, or any religion** — although there are similarities in phrasing or concepts.  
+Лудифант **не е хиндуизъм, будизъм или каквато и да е религия** — въпреки че има прилики в изразите или концепциите.  
+
+It is also **not a method**, because it contains no absolute truth.  
+Също така **не е метод**, защото не съдържа абсолютна истина.  
+
+Ludifant **does not conflict with science**, but it does not accept the view that science — quantification, determination, and strategy — is the **only valid way to understand the world**.  
+Лудифант **не противоречи на науката**, но не приема възгледа, че науката — количествено измерване, определяне и стратегии — е **единственият валиден начин да се гледа на света**.  
+
+Participants may **agree with many ideas from different religions or scientific approaches**, as long as there is **no requirement to believe, evangelize, or defend them**.  
+Участниците могат да **съгласуват с много идеи от различни религии или научни подходи**, стига да няма **задължение да вярват, проповядват или защитават** тези идеи.  
+
+> The focus is on **observation, understanding, and personal engagement**, not on dogma, spiritual authority, or exclusive scientific paradigms.  
+> Фокусът е върху **наблюдение, разбиране и лично ангажиране**, а не върху догма, духовна власт или изключителни научни парадигми.
+
+
 ## Why? / Защо?
 
 There was a profound experience in 2022.  
