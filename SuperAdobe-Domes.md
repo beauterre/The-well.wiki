@@ -63,11 +63,8 @@ SuperAdobe is an earth-building technique using **barbed wire and burlap sacks**
 
 ## Notes / Бележки
 
-- One-person domes are small and functional, **not for luxury**.  
-- Малките куполи са функционални, **не луксозни**.  
+- One-person domes are small and functional, cheap, earthquake and airstrike resistant, **not for luxury**. / Малките куполи са малки и функционални, евтини, устойчиви на земетресения и въздушни удари, **не за лукс**.
 
-- Base ring ensures **stability and drainage**.  
-- Основният пръстен осигурява **стабилност и дренаж**.  
+- Base ring ensures **stability and drainage**.  / Основният пръстен осигурява **стабилност и дренаж**.  
 
-- AI-controlled domes built into [the wall](wall) allow **regulated access and safety**.  
-- Куполите с AI контрол вътре в стената позволяват **регулиран достъп и безопасност**.  
+- AI-controlled domes built into [the wall](wall) allow **regulated access and safety**. / Куполите с AI контрол, вградени в [стената](wall), позволяват **регулиран достъп и безопасност**.
