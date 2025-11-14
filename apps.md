@@ -15,7 +15,7 @@ All apps are designed to be:
 
 ## Currently Available / В момента достъпни
 
-- [Quit Smoking / Спиране на цигарите](https://beauterre.github.io/The-well/getBetterForFree/emberBreak/) – Track quitting and stay motivated.  
+- [Quit Smoking / Спиране на цигарите](https://beauterre.github.io/The-well/getBetterForFree/VirtualSmoke/) – Track quitting and stay motivated.  
   Проследяване на напредъка при спиране на цигарите и поддържане на мотивацията.  
 
 ---
