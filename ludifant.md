@@ -1,0 +1,42 @@
+# 路迪凡特 (lù dí fán tè)  
+*A way to shine light upon the remarkableness of the ordinary / Начин да се осветли удивителността на обикновеното.*
+
+---
+
+## Why? / Защо?
+
+There was a profound experience in 2022.  
+What we call reality is no longer the same. It’s not drugs, not mental illness.  
+Имаше дълбоко преживяване през 2022 г.  
+Това, което наричаме реалност, вече не е същото. Не са наркотици, не е психично заболяване.  
+
+It took about 6 months for a sense of self to re-establish, and it has been growing since.  
+It’s hard to talk about, but somehow there is a need to express it in various ways.  
+Отне около 6 месеца за повторно установяване на усещането за себе си и оттогава то расте.  
+Трудно е да се говори за това, но по някакъв начин се появява нужда да се изрази по различни начини.  
+
+> If you understand it, you don’t need to be shown.  
+> If you need to be shown, you won’t understand it.  
+> Ако го разбираш, не е нужно да ти се показва.  
+> Ако имаш нужда да ти се показва, няма да го разбереш.  
+
+Nobody needs to know this. But it is enjoyable to communicate.  
+Никой не трябва да знае това. Но е приятно да се споделя.
+
+---
+
+## Sampo / Сампо
+
+- **March 2023 / Март 2023** — spent in Finland. The Sampo was found.  
+  Прекарано във Финландия. Сампо беше намерено.  
+
+- **May 2024 / Май 2024** — part of the Sampo became a YouTube channel [www.youtube.com/@Ludifant](http://www.youtube.com/@Ludifant)  
+  - 4.39K subscribers / абонати  
+  - 749 videos / видеа  
+  - 2,766,857 views / гледания  
+
+- **May 2025 / Май 2025** — part of the Sampo became *"The Well"* in Bulgaria.  
+  Част от Сампо се превърна в *"Бунарът"* в България.  
+
+- **November 2025 / Ноември 2025** — currently trying to create *"The Well"* (a shelter/sanctuary/retreat in Bulgaria).  
+  В момента се опитвам да създам *"Бунарът"* (убежище/санctуар/ретрийт в България).
