@@ -1,6 +1,11 @@
 # Warka Tower – Airwell / Кула-работилница – Въздушен бунар
 
-![Warka Tower](https://beauterre.github.io/The-well/warka-tower.jpg)
+| Warka Tower Step 1 | Warka Tower Step 2 |
+|------------------|------------------|
+| ![Warka Tower](https://beauterre.github.io/The-well/warka-tower.jpg) | ![Warka Tower 2](https://beauterre.github.io/The-well/warkatower2.jpg) |
+| **Step 1:** There are many designs, they were created for Ethiopia / **Стъпка 1:** Съществуват много дизайни, създадени за Етиопия | **Step 2:** In the morning dew gets trapped in the net and guided down the tower to a basin / **Стъпка 2:** Сутрешната роса се улавя в мрежата и се насочва надолу към резервоара |
+
+
 The **Warka Tower** is a traditional Ethiopian structure designed to collect potable water from humidity in the air. It uses a **mesh or condensation surface** to capture water droplets, which then flow down to a collection basin.  
 **Кулата-работилница Warka** е традиционна етиопска конструкция, предназначена за събиране на питейна вода от влагата в атмосферата. Тя използва **мрежеста или кондензационна повърхност**, която улавя капки вода, които се стичат надолу към резервоар за събиране.
 
