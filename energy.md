@@ -74,3 +74,12 @@ The center is designed to be largely **self-reliant**, integrating renewable ene
 
 - Participants can **learn hands-on** about renewable energy, thermal storage, and climate control as part of workshops.  
 - Участниците могат да **учат на практика** за възобновяема енергия, термално съхранение и контрол на климата чрез работилници.  
+
+> Note / Забележка:  
+> The energy system will be implemented **piecemeal**, gradually adding components over time.  
+> In the meantime, the compound will remain connected to the **main grid** for reliability.  
+> Most outputs will operate on **12V DC**, including lighting and small devices.  
+>  
+> Енергийният комплекс ще се реализира **поетапно**, с постепенна добавка на компонентите.  
+> Междувременно комплексът ще остане свързан към **електропреносната мрежа** за надеждност.  
+> Повечето потребители ще работят на **12V DC**, включително осветление и малки уреди.
