@@ -16,6 +16,7 @@
 - [Transportation / Транспорт](Transportation)  
 - [Trade / Търговия](Trade)  
 - [Bibliothek / Библиотека](Bibliothek)  
+- [Free Wellness Apps / Безплатни уелнес приложения](apps)
 - [Cost / Разходи](Cost)  
 - [Security / Сигурност](Security)  
 - [Local AI / Локален AI](Local%20AI)
