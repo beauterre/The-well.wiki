@@ -13,12 +13,12 @@
    - Един човек вижда различна картина от друг; разликата, интерпретирана, става дълбочина.  
    - Един човек възприема нещо различно от друг; разликата, интерпретирана, става мъдрост.  
 
-2. **The logical attitude: Gratitude, Attention, Gentleness (TAG) / Логично отношение: Благодарност, Внимание, Нежност (TAG)**  
+2. **The logical attitude: Thankfulness, Attention, Gentleness (TAG) / Логично отношение: Благодарност, Внимание, Нежност (TAG)**  
    - Once you understand, the natural way to engage with life is:  
-     - Gratitude / Благодарност  
+     - Thankfulness / Благодарност  
      - Attention / Внимание  
      - Gentleness / Нежност  
-   - TAG comes from the Hindu phrase *tat tvam asi* — “You are it.” In English, TAG is also used in the game of TAG (TAG, you are it!).  
+   - TAG plays with the Hindu/Yogic phrase *tat tvam asi* — “You are it.” In English, TAG is also used in the game of TAG (TAG, you are it!).  
    - TAG произлиза от хиндуистката фраза *tat tvam asi* — „Ти си това“. В английския език TAG се използва и в играта на догони („TAG, ти си!“).  
 
 > In Dutch, it can be phrased as: *Jij bent DAT* — DAT, Dankbaar, Attent en Teder.  
