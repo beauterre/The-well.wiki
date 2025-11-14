@@ -22,18 +22,27 @@ The center does **not operate for profit**, but ongoing costs must be met.
 
 ---
 
-## Gifts and Sustainable Contribution / Дарове и устойчив принос
+## Gifts, Voluntary Donations, and Trade Contribution / Дарове, доброволни приноси и дял от търговията
 
 - Participants are invited to adopt a mindset of **“having enough to share”**.  
-- Участниците се насърчават да възприемат мисленето **„имам достатъчно, за да споделя“**.  
+- Участниците се насърчава да възприемат мисленето **„имам достатъчно, за да споделя“**.  
 
 - Each participant is encouraged to **bring a gift** to support the center’s charity and enhance self-sustainability.  
 - Всеки участник се насърчава да **донесе дар**, за да подпомогне благотворителността на центъра и да увеличи самоподдържането.  
 
-- Gifts may include:  
+- **Voluntary donations** are welcome in addition to retreat fees.  
+- **Доброволни приноси** са добре дошли в допълнение към таксите за ретрийт.  
+
+- Workshop providers may contribute a **voluntary percentage of their trade** at the center.  
+- Създателите на работилници могат да отделят **доброволен процент от търговията** си в центъра.  
+
+- This percentage may start at **0%** for beginners, but is expected to **increase if the workshop generates income**.  
+- Този процент може да започне от **0%** за начинаещи, но се очаква да **се увеличи, ако работилницата започне да носи доход**.  
+
+- Gifts and trade contributions may include:  
   - Food rations / Хранителни запаси  
   - Solar panels / Соларни панели  
-  - Tools or other contributions / Инструменти или други приноси  
+  - Tools, materials, or other contributions / Инструменти, материали или други приноси  
 
 > The goal is a **communal support system**, where participants actively help maintain and improve the center, aligned with its charitable and self-sustaining mission.  
 > Целта е **общностна система за подкрепа**, в която участниците активно помагат за поддържането и подобряването на центъра, в съответствие с благотворителната и самоподдържаща се мисия.
