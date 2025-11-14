@@ -69,5 +69,5 @@ SuperAdobe is an earth-building technique using **barbed wire and burlap sacks**
 - Base ring ensures **stability and drainage**.  
 - Основният пръстен осигурява **стабилност и дренаж**.  
 
-- AI-controlled domes inside the wall allow **regulated access and safety**.  
+- AI-controlled domes built into [the wall](wall) allow **regulated access and safety**.  
 - Куполите с AI контрол вътре в стената позволяват **регулиран достъп и безопасност**.  
