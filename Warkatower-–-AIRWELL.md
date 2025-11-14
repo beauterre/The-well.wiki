@@ -48,12 +48,14 @@ Changes in rainfall patterns, prolonged droughts, and heatwaves may make **rain-
 > Кулите Warka предоставят алтернативен **независим водоизточник**, устойчив на суша и топлинни вълни, който може да бъде **полезен за ретрийти, убежища и планиране при извънредни ситуации**.
 
 ---
----
+# Stone-Infused Water / Вода с камъни
 
-## Stone-Infused Water / Вода с камъни
+> Note / Бележка: Drinking only distilled or overly purified water **can slowly drain minerals from the body**, which is not ideal for long-term health.  
+> Забележка: Пиенето само на дестилирана или прекалено пречистена вода **може постепенно да изчерпи минералите в организма**, което не е оптимално за дългосрочно здраве.
 
-At the top of this section, a **table will list examples of semi-precious stones and their properties**, and an image will show a **large bottle with stones**.  
-В горната част на секцията ще има **таблица с примери за полускъпоценни камъни и техните свойства**, както и изображение на **голяма бутилка с камъни**.
+The semi-precious stones provide a **symbolic and psychological benefit**, reflecting qualities like love, courage, or wisdom, while also leaning into the natural need for minerals.  
+Полускъпоценните камъни предоставят **символична и психологическа полза**, отразявайки качества като любов, смелост или мъдрост, като същевременно се отчита естествената нужда от минерали.
+
 
 | Stone / Камък | Property / Свойство | Symbolism / Символика |
 |---------------|------------------|--------------------|
