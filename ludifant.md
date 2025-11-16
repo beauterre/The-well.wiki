@@ -1,4 +1,4 @@
-# 路迪凡特 (lù dí fán tè)  
+# 🏮 路迪凡特 (lù dí fán tè)  
 *A way to shine light upon the remarkableness of the ordinary / Начин да се осветли удивителността на обикновеното.*
 
 ---
