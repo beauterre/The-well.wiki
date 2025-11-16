@@ -5,7 +5,7 @@
 - [Cost / Разходи](Cost)  
 - [Location / Местоположение](location)  
 - [Dome / Купол](dome)  
-- ["路迪凡特" (lù dí fán tè / Лудифант)](ludifant)  
+- [🏮 "路迪凡特" (lù dí fán tè / Лудифант)](ludifant)  
 - [Mission Statement / Мисия на проекта](Mission%20statement)  
 
 ## Meditation / Медитация
