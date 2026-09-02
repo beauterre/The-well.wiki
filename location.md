@@ -2,6 +2,9 @@
 
 The tentative location for *The Well / Бунарът* is a **1200 m² plot** in a small village:  
 [Google Maps link](https://maps.app.goo.gl/bGfAJt8ByWondcKJA)  
+or an abandoned orchard.
+https://www.imot.bg/obiava-1s177063298314386-prodava-zemedelska-zemya-oblast-plovdiv-s-bogdan
+
 
 - **Key considerations** / **Основни критерии**:  
   - Serene, quiet environment / Спокойна, тиха среда  
