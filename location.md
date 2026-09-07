@@ -13,6 +13,8 @@ The property is currently undeveloped. The project proposes to create the main W
 
 The location provides substantially more land than is required for the central building, allowing the project to incorporate gardens, quiet outdoor areas, paths and other elements of the Well concept while maintaining a low-density character.
 
+## construction 
+[Construction](Construction)
 ## Planning status
 
 The cadastral designation confirms that the property is within **urbanized territory** and is designated for low-rise construction up to 10 m. This is encouraging for the proposed project, but the cadastral designation alone does **not** establish all of the development rights.
