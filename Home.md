@@ -31,7 +31,10 @@
 - [Trade / Търговия](Trade)  
 - [Wiki: Free Wellness Apps / Безплатни уелнес приложения](apps)  
 - [Link: Free Wellness Apps / Безплатни уелнес приложения](https://beauterre.github.io/The-well/getBetterForFree/)  
+[Digital Skills & Language / Дигитални умения и езици
+](digital_skills)
 
+ 
 ## Financing / Финансиране
 - [Cost / Разходи](Cost)  
 
