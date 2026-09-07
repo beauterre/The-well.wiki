@@ -1,5 +1,10 @@
 # Toilets
 
+<img src="https://raw.githubusercontent.com/beauterre/The-well/main/toilets.jpg"
+     alt="The Well — toilets"
+     style="max-width: 100%; height: auto;">
+
+
 ## Proposed solution: electric incinerating toilets
 
 The Well should use self-contained **electric incinerating toilets** rather than connecting the individual toilets to the sewer system.
