@@ -1,438 +1,606 @@
 # Workshops / Работилници
 
-The Well / Бунарът hosts two types of workshops:  
+The Well / Бунарът hosts two types of workshops:
 Бунарът предлага два вида работилници:
 
-1. **Locally organised workshops** (listed under the *[Trade](trade)* section)  
-   **Локално организирани работилници** (описани в раздел *[Занаяти](trade)*)
+1. Locally organised workshops (listed under the [Trade](Trade) section)
+   Локално организирани работилници (описани в раздел [Занаяти](Trade))
 
-2. **Core workshops provided by the center itself**  
-   **Основни работилници, предоставени от самия център**
+2. Core workshops provided by the center itself
+   Основни работилници, предоставени от самия център
 
-Most workshops are led by local specialists to support regional knowledge, micro-economies, and traditional crafts.  
-Повечето работилници се водят от местни специалисти, за да се подкрепят регионалните знания, микроикономики и традиционни занаяти.
+Most workshops are led by local specialists to support regional knowledge, micro-economies, and traditional crafts.
+Повечето работилници се водят от местни специалисти, за да се подкрепят регионалните знания, микроикономиките и традиционните занаяти.
 
 ---
 
 ## Core Workshops / Основни работилници
 
-### Meditation & Acoustic Practice / Медитация и акустична практика  
-**Location:** Central Geodesic Dome  
-**Място:** Централният геодезичен купол  
+### Meditation & Acoustic Practice / Медитация и акустична практика
 
-**Focus:**  
-- Resonance training  
-- Pitch and overtone awareness  
-- Harmonic listening sessions using the dome’s tuned G#1 cavity  
-**Фокус:**  
-- Тренировка на резонанс  
-- Осъзнаване на тон и обертонове  
-- Хармонично слушане, използвайки настройката на купола към G#1
+Location: Central Geodesic Dome
+Място: Централният геодезичен купол
 
----
+Focus:
 
-### Bell Making / Изработка на камбани  
-Small bronze or steel bells tuned to the dome’s frequency intervals.  
+- Resonance training
+- Pitch and overtone awareness
+- Harmonic listening sessions using the dome's acoustic characteristics
+
+Фокус:
+
+- Тренировка на резонанс
+- Осъзнаване на тон и обертонове
+- Хармонично слушане, използващо акустичните характеристики на купола
+
+### Bell Making / Изработка на камбани
+
+Small bronze or steel bells tuned to the dome's frequency intervals.
 Малки бронзови или стоманени камбани, настроени към честотните интервали на купола.
 
----
+### Salt-Water Battery Maintenance / Поддръжка на солно-водна батерия
 
-### Salt-Water Battery Maintenance / Поддръжка на солено-водна батерия  
-Building, maintaining, and safely operating modular salt-water cells used on site.  
+Building, maintaining, and safely operating modular salt-water cells used on site.
 Изграждане, поддръжка и безопасна работа с модулни солно-водни клетки, използвани на място.
 
----
+### Permaculture Guild Care / Пермакултурни гилдови системи
 
-### Permaculture Guild Care / Пермакултурни гилдови системи  
-Four shelters are dedicated to caretakers of the **four independent guild areas** (forest, shrub, herbaceous, wet guilds).  
-Четири заслона са предназначени за грижащите се за **четирите независими гилдови зони** (горска, храстова, тревиста и влажна).
+Four shelters are dedicated to caretakers of the four independent guild areas (forest, shrub, herbaceous, wet guilds).
+Четири заслона са предназначени за грижащите се за четирите независими гилдови зони (горска, храстова, тревиста и влажна).
 
-Training covers:  
-- Soil microbiome basics  
-- Tree companion guilds  
-- Water routing and micro-climate shaping  
-- Seasonal maintenance  
-Обучението обхваща:  
-- Основи на почвения микробиом  
-- Гилдови системи около дървета  
-- Водни маршрути и формиране на микроклимат  
+Training covers:
+Обучението обхваща:
+
+- Soil microbiome basics
+- Tree companion guilds
+- Water routing and micro-climate shaping
+- Seasonal maintenance
+
+- Основи на почвения микробиом
+- Гилдови системи около дърветата
+- Водни маршрути и формиране на микроклимат
 - Сезонна поддръжка
 
 ---
 
 ## Bulgarian Cultural Workshops / Български културни работилници
 
-These workshops remain open for **visiting teachers and local practitioners**.  
-Тези работилници са отворени за **гостуващи преподаватели и местни практици**.
+These workshops remain open for visiting teachers and local practitioners.
+Тези работилници са отворени за гостуващи преподаватели и местни практици.
 
-They align with the center’s acoustic, ecological, and low-impact philosophy.  
-Те съответстват на акустичната, екологична и ниско-въздействена философия на центъра.
+They align with the center's acoustic, ecological, and low-impact philosophy.
+Те съответстват на акустичната, екологичната и нисковъздействваща философия на центъра.
 
----
+### Bulgarian Healing Song / Лечебно пеене
 
-### Bulgarian Healing Song (Лечебно пеене)  
-Includes:  
-- Drone-based singing  
-- Open-throat Balkan resonance  
-- Traditional rhythmic phrasing  
-Включва:  
-- Пеене върху бордон  
-- Балкански открит резонанс  
+Includes:
+Включва:
+
+- Drone-based singing
+- Open-throat Balkan resonance
+- Traditional rhythmic phrasing
+
+- Пеене върху бордон
+- Балкански открит резонанс
 - Традиционни ритмични фрази
 
-Suitable for the dome’s acoustics.  
+Suitable for the dome's acoustics.
 Подходящо за акустиката на купола.
 
----
+### Gaida & Kaval Basics / Гайда и кавал – основи
 
-### Gaida & Kaval Basics (Гайда и кавал – основи)  
-Low-volume practice focused on breath, drone stability, and modal improvisation.  
+Low-volume practice focused on breath, drone stability, and modal improvisation.
 Нискоинтензивна практика, фокусирана върху дишане, стабилен бордон и модална импровизация.
 
----
+### Tŭpan Pulse Training / Тъпан – пулсация
 
-### Tŭpan Pulse Training (Тъпан – пулсация)  
-Not full-volume drumming; focused on:  
-- Rhythm frameworks  
-- Pulse entrainment  
-- Low-intensity frame drumming  
-Не е силно биене, а работа с:  
-- Ритмични рамки  
-- Синхронизация на пулса  
+Not full-volume drumming; focused on:
+Не е силно биене, а работа с:
+
+- Rhythm frameworks
+- Pulse entrainment
+- Low-intensity frame drumming
+
+- Ритмични рамки
+- Синхронизация на пулса
 - Нискоинтензивни тъпанджийски техники
 
----
+### Wood & Felt Craft / Дърво и вълна
 
-### Wood & Felt Craft (Дърво и вълна)  
-Traditional Bulgarian techniques:  
-- Spoon carving  
-- Felt mat making  
-- Wool cleaning and natural dyeing  
-Традиционни български техники:  
-- Дялкане на лъжици  
-- Изработка на кече  
+Traditional Bulgarian techniques:
+Традиционни български техники:
+
+- Spoon carving
+- Felt mat making
+- Wool cleaning and natural dyeing
+
+- Дялкане на лъжици
+- Изработка на кече
 - Почистване и багрене на вълна с естествени багрила
 
----
+### Herbal Traditions & Ethnobotany / Билки и етноботаника
 
-### Herbal Traditions & Ethnobotany (Билки и етноботаника)  
-Focused on Bulgarian species: St. John’s wort, oregano, thyme, yarrow.  
-Фокус върху български видове: жълт кантарион, риган, мащерка, бял равнец.
+Focused on Bulgarian species such as St. John's wort, oregano, thyme, and yarrow.
+Фокус върху български видове като жълт кантарион, риган, мащерка и бял равнец.
 
-Includes drying, safe use, and cultural context.  
+Includes drying, safe use, and cultural context.
 Включва сушене, безопасна употреба и културен контекст.
 
 ---
 
 ## Open Slots / Свободни слотове
 
-Teachers, locals, and travelling specialists may offer workshops in:  
-- Sound and resonance  
-- Natural building  
-- Traditional crafts  
-- Ecological technologies  
-- Bulgarian folk practices  
-Преподаватели, местни хора и пътуващи специалисти могат да предлагат работилници в:  
-- Звук и резонанс  
-- Естествено строителство  
-- Традиционни занаяти  
-- Екологични технологии  
-- Български народни практики
+Teachers, locals, and travelling specialists may offer workshops in:
+Преподаватели, местни хора и пътуващи специалисти могат да предлагат работилници в:
 
-All workshops must comply with the quiet-zone rules and low-impact guidelines.  
+- Sound and resonance
+- Natural building
+- Traditional crafts
+- Ecological technologies
+- Bulgarian folk practices
+- Practical repair skills
+- Gardening and food production
+- Digital skills
+- Other locally relevant subjects
+
+- Звук и резонанс
+- Естествено строителство
+- Традиционни занаяти
+- Екологични технологии
+- Български народни практики
+- Практически ремонтни умения
+- Градинарство и производство на храна
+- Дигитални умения
+- Други теми от значение за местната общност
+
+All workshops must comply with the quiet-zone rules and low-impact guidelines.
 Всички работилници трябва да спазват правилата за тиха зона и минимално въздействие.
+
+---
 
 ## Booking & Revenue Model / Система за записване и приходи
 
-All workshops at *The Well / Бунарът* use a **single unified booking system** on the center’s website.  
-Всички работилници в *Бунарът* използват **единна система за записване** на сайта на центъра.
+All workshops at The Well / Бунарът use a single unified booking system on the center's website.
+Всички работилници в Бунарът използват единна система за записване на сайта на центъра.
 
 ### How Payments Work / Как работят плащанията
 
-- **Workshop fees go directly to the teacher** (local specialist or visiting instructor).  
-- **Таксите от работилниците отиват директно при преподавателя** (местен специалист или гостуващ инструктор).
+- Workshop fees go directly to the teacher (local specialist or visiting instructor).
+- Таксите от работилниците отиват директно при преподавателя (местен специалист или гостуващ инструктор).
 
-- The center is **non-profit** and does not take a margin on first-time workshops.  
-- Центърът е **непечеливш** и не взема комисионна за първи провеждания.
+- The center is non-profit and does not take a margin on first-time workshops.
+- Центърът е непечеливш и не взема комисионна за първи провеждания.
 
-- For **repeat workshops**, teachers contribute a **small percentage** to support infrastructure maintenance (water systems, dome upkeep, batteries, gardens).  
-- При **повторни работилници**, преподавателите дават **малък процент**, който подпомага поддръжката на инфраструктурата (водни системи, купола, батериите, градините).
+- For repeat workshops, teachers may contribute a small percentage to support infrastructure maintenance.
+- При повторни работилници преподавателите могат да дават малък процент, който подпомага поддръжката на инфраструктурата.
+
+Potential maintenance costs include water systems, dome upkeep, energy systems, batteries, gardens, workshop infrastructure and shared facilities.
+Потенциалните разходи за поддръжка включват водни системи, поддръжка на купола, енергийни системи, батерии, градини, работилнична инфраструктура и общи съоръжения.
 
 ### Rationale / Логика на системата
 
-- Encourages **local micro-economies** while keeping the center financially sustainable.  
-- Насърчава **местните микроикономики**, като едновременно поддържа устойчивостта на центъра.
+- Encourages local micro-economies while keeping the center financially sustainable.
+- Насърчава местните микроикономики, като едновременно подпомага финансовата устойчивост на центъра.
 
-- Ensures that **teachers are properly compensated** without turning the site into a commercial venue.  
-- Гарантира, че **преподавателите са адекватно възнаградени**, без мястото да се превръща в комерсиален обект.
+- Ensures that teachers are properly compensated without turning the site into a conventional commercial venue.
+- Гарантира, че преподавателите са адекватно възнаградени, без мястото да се превръща в традиционен търговски обект.
 
-- Keeps workshop pricing **affordable**, since the center does not add profit margins.  
-- Поддържа цените **достъпни**, тъй като центърът не добавя печалба.
+- Keeps workshop pricing affordable by avoiding unnecessary margins.
+- Поддържа цените на работилниците достъпни чрез избягване на ненужни надценки.
 
-# Community Skills & Market Hub
+---
 
-## Purpose
+## Community Skills & Market Hub / Общностен център за умения и пазар
 
-The Well has always included a practical workshop and skills component.
+The workshop concept can grow beyond individual workshops into a small community infrastructure for skills, making, teaching and local trade.
+Концепцията за работилниците може да се развие отвъд отделните занимания в малка обществена инфраструктура за умения, производство, обучение и местна търговия.
 
-The intention is to create a small **Community Skills & Market Hub** where local people can make, repair, demonstrate, teach and sell products and services.
+The Community Skills & Market Hub is intended to provide practical infrastructure that individual makers, tradespeople and small producers may not be able to provide for themselves.
+Общностният център за умения и пазар има за цел да предостави практическа инфраструктура, която отделни производители, занаятчии и малки предприемачи може да не могат да осигурят самостоятелно.
 
-The concept is inspired in part by municipal market-stall facilities seen in Romania, but expanded beyond a conventional market.
+The idea is inspired in part by municipal market facilities seen in Romania, where municipalities provide simple market infrastructure for local economic activity.
+Идеята е вдъхновена отчасти от общински пазарни съоръжения, видени в Румъния, където общините предоставят проста инфраструктура за местна икономическа дейност.
 
-The Hub would provide simple shared infrastructure that individual small makers and traders often cannot afford themselves.
+The Well would expand this model by combining market space with workshops, education, shared infrastructure and social inclusion.
+Бунарът би разширил този модел чрез съчетаване на пазарно пространство с работилници, обучение, споделена инфраструктура и социално включване.
 
-## Core Infrastructure
+### Purpose / Цел
+
+The Hub is intended to create a place where people can:
+
+- make things
+- repair things
+- demonstrate skills
+- teach skills
+- learn practical skills
+- develop small businesses
+- sell products
+- offer services
+- exchange knowledge
+- meet other members of the local community
+
+Центърът има за цел да създаде място, където хората могат:
+
+- да произвеждат
+- да ремонтират
+- да демонстрират умения
+- да преподават умения
+- да усвояват практически умения
+- да развиват малък бизнес
+- да продават продукти
+- да предлагат услуги
+- да обменят знания
+- да се срещат с други членове на местната общност
+
+The objective is not to create a shopping centre.
+Целта не е създаването на търговски център.
+
+The objective is to create a small, accessible platform for local skills, micro-enterprise, education and community activity.
+Целта е да се създаде малка и достъпна платформа за местни умения, микропредприемачество, обучение и обществена дейност.
+
+### Market Infrastructure / Пазарна инфраструктура
 
 The planned infrastructure may include:
+Планираната инфраструктура може да включва:
 
-- covered or semi-covered market stalls
-- electricity available at each stall
-- shared Wi-Fi
-- lockable storage
-- work tables and shared workspace
-- basic water access where required
-- lighting
-- waste and recycling facilities
-- sheltered teaching/workshop areas
-- shared tools and equipment where appropriate
-- spaces for demonstrations and practical education
+- Covered or semi-covered market stalls
+- Покрити или частично покрити пазарни щандове
 
-The infrastructure should remain simple, robust and inexpensive to maintain.
+- Electricity available at each stall
+- Електричество на всеки щанд
 
-The objective is not to create a commercial shopping centre.
+- Shared Wi-Fi
+- Споделен Wi-Fi
 
-It is to create a **small local platform for skills, micro-enterprise, education and community activity**.
+- Lockable storage
+- Заключващи се складови пространства
 
-## Skills & Education
+- Work tables and shared workspace
+- Работни маси и споделено работно пространство
 
-The Hub can be used for practical education and demonstrations, including activities such as:
+- Lighting
+- Осветление
 
-- woodworking
-- metalworking
-- textiles and sewing
-- ceramics
-- traditional crafts
-- cooking and food preparation
-- gardening
-- permaculture
-- food preservation
-- repair skills
-- bicycle repair
-- construction skills
-- digital skills
-- computer and AI education
-- small-business skills
-- creative arts
-- other skills proposed by local participants
+- Water access where required
+- Достъп до вода, когато е необходимо
 
-The programme will remain flexible and respond to local interest.
+- Waste and recycling facilities
+- Съоръжения за отпадъци и рециклиране
 
-A person with a useful skill should be able to become both a **teacher and a maker/trader**.
+- Sheltered teaching and workshop areas
+- Защитени пространства за обучение и работилници
 
-## Local Market
+- Shared tools and equipment where appropriate
+- Споделени инструменти и оборудване, когато е подходящо
 
-The stalls can provide space for:
+- Spaces for demonstrations and practical education
+- Пространства за демонстрации и практическо обучение
 
-- local makers
-- craftspeople
-- small producers
-- gardeners and growers
-- repairers
-- independent tradespeople
-- social enterprises
-- community organisations
-- people developing a new small business
+The infrastructure should remain simple, robust, accessible and inexpensive to maintain.
+Инфраструктурата трябва да остане проста, здрава, достъпна и евтина за поддръжка.
 
-Some spaces could be offered free or at reduced cost for educational, community or social-inclusion activities.
+### Skills & Education / Умения и обучение
 
-Other spaces could operate on a commercial basis.
+The Hub can host practical education in areas such as:
+Центърът може да предлага практическо обучение в области като:
+
+- Woodworking
+- Дървообработване
+
+- Metalworking
+- Металообработване
+
+- Textiles and sewing
+- Текстил и шиене
+
+- Ceramics
+- Керамика
+
+- Traditional crafts
+- Традиционни занаяти
+
+- Cooking and food preparation
+- Готвене и приготвяне на храна
+
+- Gardening
+- Градинарство
+
+- Permaculture
+- Пермакултура
+
+- Food preservation
+- Съхранение и консервиране на храни
+
+- Repair skills
+- Ремонтни умения
+
+- Bicycle repair
+- Ремонт на велосипеди
+
+- Natural and low-impact building
+- Естествено и нисковъздействуващо строителство
+
+- Digital skills
+- Дигитални умения
+
+- Computer and AI education
+- Обучение по компютри и изкуствен интелект
+
+- Small-business skills
+- Умения за малък бизнес
+
+- Creative arts
+- Творчески изкуства
+
+The programme should remain flexible and respond to local interest and available teachers.
+Програмата трябва да остане гъвкава и да се развива според местния интерес и наличните преподаватели.
+
+A person with a useful skill should be able to become both a teacher and a maker or trader.
+Човек с полезно умение трябва да може да бъде едновременно преподавател и производител или търговец.
+
+### Local Market / Местен пазар
+
+Market spaces may be used by:
+Пазарните пространства могат да се използват от:
+
+- Local makers
+- Местни производители
+
+- Craftspeople
+- Занаятчии
+
+- Small producers
+- Малки производители
+
+- Gardeners and growers
+- Градинари и земеделски производители
+
+- Repairers
+- Ремонтни специалисти
+
+- Independent tradespeople
+- Самостоятелно работещи специалисти
+
+- Social enterprises
+- Социални предприятия
+
+- Community organisations
+- Обществени организации
+
+- People developing a new small business
+- Хора, които развиват нов малък бизнес
+
+Some spaces may be offered free or at reduced cost for educational, community or social-inclusion activities.
+Някои пространства могат да бъдат предоставяни безплатно или на намалена цена за образователни, обществени или дейности за социално включване.
+
+Other spaces may operate on a commercial basis.
+Други пространства могат да работят на търговски принцип.
 
 This mixed model can help the Hub become financially sustainable while maintaining a strong community function.
+Този смесен модел може да помогне на центъра да стане финансово устойчив, като същевременно запази силна обществена функция.
 
-## Social Inclusion
+### Social Inclusion / Социално включване
 
-An important part of the concept is to make practical skills and small-scale economic activity accessible to people who would otherwise have difficulty participating.
+An important objective is to make practical skills and small-scale economic activity accessible to people who may otherwise have difficulty participating.
+Важна цел е практическите умения и малката икономическа дейност да бъдат достъпни за хора, които иначе биха имали затруднения да участват.
 
-Potential target groups may include:
+Potential participants may include:
 
-- unemployed people
-- economically inactive people
-- young people
-- older people wishing to pass on skills
-- people at risk of social exclusion
-- people from vulnerable households
-- people seeking to develop a new livelihood
-- people interested in starting a small business
-- people who already possess useful practical skills but lack workspace or access to a market
+- Unemployed people
+- Безработни хора
 
-Participation and eligibility would be defined according to the requirements of the relevant funding programme.
+- Economically inactive people
+- Икономически неактивни хора
 
-## Potential EU Funding Routes
+- Young people
+- Млади хора
 
-The Community Skills & Market Hub is intended to be developed through several complementary EU funding routes rather than relying on a single grant.
+- Older people wishing to pass on skills
+- Възрастни хора, желаещи да предадат своите умения
 
-### 1. LEADER / Community-Led Local Development
+- People at risk of social exclusion
+- Хора в риск от социално изключване
 
-**Primary programme to investigate: МИГ – Община Марица**
+- People from vulnerable households
+- Хора от уязвими домакинства
 
-Municipality Maritsa has an established Local Action Group (МИГ – Община Марица) operating under the 2023–2027 Community-Led Local Development framework.
+- People seeking to develop a new livelihood
+- Хора, търсещи нов начин за препитание
 
-Previous MИГ–Община Марица procedures have included:
+- People interested in starting a small business
+- Хора, заинтересовани от започване на малък бизнес
 
-- investment in small-scale infrastructure
-- investment in non-agricultural activities
-- local cultural and natural heritage
-- agricultural investment
+- People who already possess useful practical skills but lack workspace or access to a market
+- Хора, които вече притежават практически умения, но нямат работно пространство или достъп до пазар
 
-The current 2023–2027 strategy should therefore be examined first for measures that could support the Community Skills & Market Hub.
+Actual target groups and participation conditions will be defined according to the requirements of each relevant programme or partnership.
+Конкретните целеви групи и условията за участие ще бъдат определяни според изискванията на съответната програма или партньорство.
 
-The Hub is particularly suited to the LEADER principle because it combines:
+---
 
-- local economic activity
-- employment and income opportunities
-- community participation
-- rural development
-- local skills
-- small-scale infrastructure
-- social and environmental benefits
+## Potential EU Funding Routes / Потенциални европейски източници на финансиране
 
-A future application could potentially cover physical infrastructure, equipment or a related non-agricultural/community activity, depending on the specific MИГ measure and eligible applicant.
+The Community Skills & Market Hub is intended to be developed through several complementary funding routes rather than relying on a single grant.
+Общностният център за умения и пазар е предвиден да се развива чрез няколко допълващи се източника на финансиране, вместо да разчита на един-единствен грант.
 
-The project will not assume eligibility until the relevant 2026–2027 call and its detailed conditions have been checked.
+Funding eligibility will always depend on the specific call, applicant, activity, ownership structure and expenditure rules in force at the time of application.
+Допустимостта за финансиране винаги ще зависи от конкретната процедура, кандидата, дейността, структурата на собствеността и правилата за допустимите разходи, действащи към момента на кандидатстване.
 
-### 2. Human Resources Development Programme 2021–2027
+### LEADER / CLLD — MИГ – Община Марица
 
-**Programme: Програма „Развитие на човешките ресурси“ 2021–2027**
+The first funding route to investigate is the Local Action Group **МИГ – Община Марица**, operating under the 2023–2027 Community-Led Local Development (ВОМР / LEADER) framework.
+Първият източник на финансиране за проучване е МИГ – Община Марица, работеща по подхода ВОМР / LEADER за периода 2023–2027 г.
 
-The Human Resources Development Programme is a potential route for the **people and activities** operating through the Hub rather than simply the physical infrastructure.
+The current strategy is intended to support locally identified development needs within Municipality Maritsa.
+Настоящата стратегия има за цел да подкрепя местно определени потребности за развитие на територията на Община Марица.
 
-Relevant themes include:
+The Community Skills & Market Hub may potentially fit measures related to:
 
-- employment
-- social inclusion
-- vulnerable groups
-- skills
-- social innovation
-- access to the labour market
-- community-based activities
-- development of social-economy initiatives
+- Small-scale local infrastructure
+- Малка по мащаб местна инфраструктура
 
-The EU-funded Bulgarian programme has specifically allocated resources to social experimentation and social innovation in the areas of employment and social inclusion.
+- Non-agricultural activities
+- Неземеделски дейности
 
-The Hub could therefore potentially become the physical environment for a social-innovation project.
+- Local economic activity
+- Местна икономическа дейност
 
-Examples could include:
+- Local culture and identity
+- Местна култура и идентичност
 
-- training unemployed people in practical skills
-- helping people develop small income-generating activities
-- combining training with real market experience
-- providing mentoring for micro-enterprise
-- testing new approaches to social inclusion
-- intergenerational transfer of practical skills
-- connecting local makers with markets
-- providing structured activities for socially isolated people
+- Community development
+- Развитие на местната общност
 
-The project would need to be designed around the objectives and eligible beneficiaries of the specific procedure.
+- Skills and local entrepreneurship
+- Умения и местно предприемачество
 
-### 3. Social Economy / Social Enterprise Funding
+The exact eligible measures, applicants, expenditure categories and funding limits must be checked against each current or future MИГ call.
+Точните допустими мерки, кандидати, категории разходи и размери на финансиране трябва да бъдат проверявани спрямо всяка действаща или бъдеща процедура на МИГ.
 
-The project should also investigate future procedures supporting the **social and solidarity economy**.
+### Human Resources Development Programme 2021–2027 / Програма „Развитие на човешките ресурси“ 2021–2027
 
-The Hub could potentially operate partly as a social enterprise or in partnership with a social enterprise.
+The Human Resources Development Programme may be relevant primarily to the **people, training and social-inclusion activities** of the Hub rather than to the physical infrastructure itself.
+Програмата „Развитие на човешките ресурси“ може да бъде особено подходяща за **хората, обученията и дейностите за социално включване**, а не непременно за самата физическа инфраструктура.
+
+Potential activities could include:
+
+- Skills training
+- Обучение за придобиване на умения
+
+- Employment support
+- Подкрепа за заетост
+
+- Social inclusion activities
+- Дейности за социално включване
+
+- Support for vulnerable groups
+- Подкрепа за уязвими групи
+
+- Social innovation
+- Социални иновации
+
+- Community-based activities
+- Дейности, базирани в общността
+
+- Support for people developing income-generating activities
+- Подкрепа за хора, развиващи доходоносни дейности
+
+The Hub could provide the physical environment in which such programmes are delivered.
+Центърът може да предостави физическата среда, в която такива програми да се реализират.
+
+### Social Economy / Social Enterprise / Социална икономика и социални предприятия
+
+Future programmes supporting the social and solidarity economy should also be investigated.
+Следва да бъдат проучвани и бъдещи програми в подкрепа на социалната и солидарната икономика.
+
+The Hub could potentially operate partly through a social enterprise or in partnership with a social enterprise.
+Центърът потенциално може да работи частично като социално предприятие или в партньорство със социално предприятие.
 
 Possible activities include:
 
-- employing people facing barriers to employment
-- training and mentoring
-- production and sale of goods
-- repair services
-- craft production
-- local food-related activities
-- workshops
-- community services
+- Employment of people facing barriers to employment
+- Заетост на хора, срещащи пречки пред достъпа до пазара на труда
 
-The commercial activity would not replace the social purpose.
+- Training and mentoring
+- Обучение и наставничество
 
-Instead, earned income could contribute to the long-term sustainability of the social programme.
+- Production and sale of goods
+- Производство и продажба на стоки
 
-The legal structure should therefore be investigated before applying for funding.
+- Repair services
+- Ремонтни услуги
 
-### 4. Integrated Territorial Investment / Regional Development
+- Craft production
+- Занаятчийско производство
 
-**Programme: Програма „Развитие на регионите“ 2021–2027**
+- Community services
+- Обществени услуги
 
-Regional-development funding is potentially relevant where the Hub can be incorporated into a wider territorial project.
+The commercial activity would support the social purpose rather than replace it.
+Търговската дейност би подпомагала социалната цел, а не би я замествала.
 
-Integrated Territorial Investment (ИТИ) is particularly interesting because the approach can combine funding from several EU programmes around a common territorial objective.
+### Regional Development / Регионално развитие
 
-Previous ITI procedures have brought together programmes covering:
+The Programme "Development of the Regions" 2021–2027 and Integrated Territorial Investment (ИТИ) may become relevant if the Hub develops into a larger partnership project.
+Програмата „Развитие на регионите“ 2021–2027 г. и Интегрираните териториални инвестиции (ИТИ) могат да станат подходящи, ако центърът се развие в по-голям партньорски проект.
 
-- regional development
-- environment
-- education
-- human resources
-- business competitiveness
-- research, innovation and digitalisation
-
-Some approved regional-development procedures specifically include social infrastructure and educational infrastructure.
-
-The Community Skills & Market Hub could therefore potentially form part of a larger partnership project involving:
+Possible partners could include:
 
 - Municipality Maritsa
-- a local NGO or social enterprise
-- local educational organisations
-- community organisations
-- local businesses
-- other relevant partners
+- Община Марица
 
-This route would be more complicated than applying directly to a small MИГ measure, but could become important if the project grows beyond the capacity of a small local grant.
+- Local NGOs
+- Местни неправителствени организации
 
-### 5. Digital Connectivity
+- Schools and educational organisations
+- Училища и образователни организации
 
-The Hub should also investigate EU and national opportunities for:
+- Social enterprises
+- Социални предприятия
 
-- public/community Wi-Fi
-- digital education
-- computer access
-- digital skills
-- local networking
-- online sales and marketing
-- digital fabrication
-- AI education
+- Local businesses
+- Местен бизнес
 
-Wi-Fi is not intended merely as visitor convenience.
+- Community organisations
+- Обществени организации
 
-It is part of the infrastructure allowing small traders, makers and students to participate in the modern economy.
+A larger partnership could potentially combine infrastructure, skills, employment, education and social inclusion objectives.
+По-голямо партньорство би могло да обедини цели в областта на инфраструктурата, уменията, заетостта, образованието и социалното включване.
 
-Where appropriate, the Hub could therefore be presented as a **digital and practical skills facility**, rather than simply a physical market.
+### Digital Infrastructure / Дигитална инфраструктура
 
-## Potential Project Structure
+Digital connectivity is considered part of the Hub's basic infrastructure rather than simply a visitor convenience.
+Дигиталната свързаност се разглежда като част от основната инфраструктура на центъра, а не просто като удобство за посетителите.
 
-The long-term concept could therefore consist of several connected elements:
+Potential infrastructure includes:
+
+- Wi-Fi
+- Wi-Fi
+
+- Shared computers
+- Споделени компютри
+
+- Digital education
+- Дигитално обучение
+
+- Online sales and marketing
+- Онлайн продажби и маркетинг
+
+- Digital fabrication
+- Дигитално производство
+
+- AI and computer education
+- Обучение по изкуствен интелект и компютри
+
+Relevant digital and skills programmes should therefore be investigated as the project develops.
+Затова с развитието на проекта следва да бъдат проучвани подходящи програми в областта на дигитализацията и уменията.
+
+---
+
+## Possible Project Structure / Възможна структура на проекта
+
+The Community Skills & Market Hub connects several functions:
+Общностният център за умения и пазар свързва няколко функции:
 
 ```text
-                         THE WELL
+                    COMMUNITY / ОБЩНОСТ
                             |
-             +--------------+--------------+
-             |                             |
-       Community Hub                 Meditation /
-             |                         Retreat
-             |
-      +------+------+ 
-      |             |
-   Workshops      Market
-      |             |
-      |       Makers / Traders
-      |
-   Skills &
-   Education
-      |
-      +----------------------+
-                             |
-                       Social Inclusion
-                             |
-                    Employment / Enterprise
-
-
-
-
+          +-----------------+-----------------+
+          |                 |                 |
+       WORKSHOPS          MARKET          EDUCATION
+     РАБОТИЛНИЦИ          ПАЗАР           ОБУЧЕНИЕ
+          |                 |                 |
+          +-----------------+-----------------+
+                            |
+                    PRACTICAL SKILLS
+                 ПРАКТИЧЕСКИ УМЕНИЯ
+                            |
+              +-------------+-------------+
+              |                           |
+        MICRO-ENTERPRISE            SOCIAL INCLUSION
+       МИКРОПРЕДПРИЕМАЧЕСТВО       СОЦИАЛНО ВКЛЮЧВАНЕ
+              |                           |
+              +-------------+-------------+
+                            |
+                     LOCAL ECONOMY
+                  МЕСТНА ИКОНОМИКА
