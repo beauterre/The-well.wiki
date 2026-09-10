@@ -1,3 +1,4 @@
+![ChatGPT Image](https://raw.githubusercontent.com/beauterre/The-well/main/ChatGPT%20Image%20Sep%2010,%202026,%2007_55_47%20AM.png)
 
 
 # PROJECT: JWarka
