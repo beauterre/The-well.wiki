@@ -4,22 +4,28 @@
 
 Possible locations..
 
-**A) Bogdan** — about 49 decares; an old orchard with many trees, fencing, water, irrigation, and an agricultural outbuilding. It aligns much better with my original vision and offers seclusion. The downsides are the distance from Plovdiv and the price—around €49,000.
-https://www.google.com/maps/place/42%C2%B038'35.7%22N+24%C2%B039'35.9%22E/@42.6432569,24.6573871,17z
-[Listing – Bogdan](https://imoti.info/obiava/39501202-prodava-zemedelska-zemya-oblast-plovdiv-s-bogdan)
+>>>1.  Bogdan** — about 49 decares; an old orchard with many trees, fencing, water, irrigation, and an agricultural outbuilding. It aligns much better with my original vision and offers seclusion. The downsides are the distance from Plovdiv and the price—around €49,000.
 
-**B) Stroevo** — about 4.2 decares of orchard land, just 13 km from Plovdiv. The price is around €12,500, leaving more funds for water, planting, fencing, and development. The downsides are the size and shape—roughly 25 × 170 m—as well as the presence of several neighboring properties. 
-https://www.google.com/maps?q=42.271286%2C24.664859
-[Another listing – Stroevo](https://dreamhouse.imot.bg/obiava-1s171716609836756-prodava-zemedelska-zemya-oblast-plovdiv-s-stroevo-m-manastira)
+>>>[📍 – Stroevo](https://www.google.com/maps/place/42%C2%B038'35.7%22N+24%C2%B039'35.9%22E/@42.6432569,24.6573871,17z)
 
-**C) Manole** — the property Ogi told me about and which I have already seen. 4.9 decares, with a fence, electricity, sewage, and water connections; zoned for low-rise residential construction. It is different from the other two and does not yet have any plantings.
-[Google Maps – Manole](https://www.google.com/maps/place/42%C2%B011%2710.1%22N+24%C2%B055%2721.8%22E)
+>>>[🗐– Bogdan](https://imoti.info/obiava/39501202-prodava-zemedelska-zemya-oblast-plovdiv-s-bogdan)
 
-**D) Sferika, Saedinenie** — the place Gencho and his wife created, featuring several domes and an already developed environment. They have offered to let me set up my own dome there and use the site.
-[Google Maps – Sferika](https://www.google.com/maps/place/Sferika/@42.2732211,24.5475142,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x14accb084f0d1d99:0x9638bf4d8770ca64!8m2!3d42.2732211!4d24.5500891!16s%2Fg%2F11fn0sd_kh?entry=ttu&g_ep=EgoyMDI2MDkxMy4wIKXMDSoASAFQAw%3D%3D)
+>>>2.  Stroevo** — about 4.2 decares of orchard land, just 13 km from Plovdiv. The price is around €12,500, leaving more funds for water, planting, fencing, and development. The downsides are the size and shape—roughly 25 × 170 m—as well as the presence of several neighboring properties. 
 
+>>>[📍 – Stroevo](https://www.google.com/maps?q=42.271286%2C24.664859)
 
- for a 4,899 m² private plot in **Manole, Municipality of Maritsa, Plovdiv Province, Bulgaria**.
+>>>[🗐– Stroevo](https://dreamhouse.imot.bg/obiava-1s171716609836756-prodava-zemedelska-zemya-oblast-plovdiv-s-stroevo-m-manastira)
+
+>>>3.  Manole** — the property Ogi told me about and which I have already seen. 4.9 decares, with a fence, electricity, sewage, and water connections; zoned for low-rise residential construction. It is different from the other two and does not yet have any plantings.
+
+>>>[📍 – Manole](https://www.google.com/maps/place/42%C2%B011%2710.1%22N+24%C2%B055%2721.8%22E)
+
+>>>4. Sferika, Saedinenie** — the place Gencho and his wife created, featuring several domes and an already developed environment. They have offered to let me set up my own dome there and use the site.
+
+>>>[📍 – Sferika](https://www.google.com/maps/place/Sferika/@42.2732211,24.5475142,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x14accb084f0d1d99:0x9638bf4d8770ca64!8m2!3d42.2732211!4d24.5500891!16s%2Fg%2F11fn0sd_kh?entry=ttu&g_ep=EgoyMDI2MDkxMy4wIKXMDSoASAFQAw%3D%3D)
+
+<!-- This is a comment in Markdown 
+(this I thought was my first choice.. not so sure now.. for a 4,899 m² private plot in **Manole, Municipality of Maritsa, Plovdiv Province, Bulgaria**.
 
 **Cadastral property:** `ПИ 47086.502.1128`
 **Address:** ул. „35-та“, с. Маноле
@@ -31,6 +37,7 @@ https://www.google.com/maps?q=42.271286%2C24.664859
 The property is currently undeveloped. The project proposes to create the main Well building on the site, centred around a meditation and relief space in a dome of approximately **11.5 × 11.5 m**. Small accommodation buildings may also be developed as part of the project.
 
 The location provides substantially more land than is required for the central building, allowing the project to incorporate gardens, quiet outdoor areas, paths and other elements of the Well concept while maintaining a low-density character.
+)-->
 
 ## construction 
 [Construction](Construction)
