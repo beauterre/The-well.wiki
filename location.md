@@ -1,6 +1,25 @@
 # Location
 
-**The Well** is planned for a 4,899 m² private plot in **Manole, Municipality of Maritsa, Plovdiv Province, Bulgaria**.
+**The Well** has a few possible locations I am investigating.
+
+Possible locations..
+
+**A) Bogdan** — about 49 decares; an old orchard with many trees, fencing, water, irrigation, and an agricultural outbuilding. It aligns much better with my original vision and offers seclusion. The downsides are the distance from Plovdiv and the price—around €49,000.
+https://www.google.com/maps/place/42%C2%B038'35.7%22N+24%C2%B039'35.9%22E/@42.6432569,24.6573871,17z
+[Listing – Bogdan](https://imoti.info/obiava/39501202-prodava-zemedelska-zemya-oblast-plovdiv-s-bogdan)
+
+**B) Stroevo** — about 4.2 decares of orchard land, just 13 km from Plovdiv. The price is around €12,500, leaving more funds for water, planting, fencing, and development. The downsides are the size and shape—roughly 25 × 170 m—as well as the presence of several neighboring properties. 
+https://www.google.com/maps?q=42.271286%2C24.664859
+[Another listing – Stroevo](https://dreamhouse.imot.bg/obiava-1s171716609836756-prodava-zemedelska-zemya-oblast-plovdiv-s-stroevo-m-manastira)
+
+**C) Manole** — the property Ogi told me about and which I have already seen. 4.9 decares, with a fence, electricity, sewage, and water connections; zoned for low-rise residential construction. It is different from the other two and does not yet have any plantings.
+[Google Maps – Manole](https://www.google.com/maps/place/42%C2%B011%2710.1%22N+24%C2%B055%2721.8%22E)
+
+**D) Sferika, Saedinenie** — the place Gencho and his wife created, featuring several domes and an already developed environment. They have offered to let me set up my own dome there and use the site.
+[Google Maps – Sferika](https://www.google.com/maps/place/Sferika/@42.2732211,24.5475142,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x14accb084f0d1d99:0x9638bf4d8770ca64!8m2!3d42.2732211!4d24.5500891!16s%2Fg%2F11fn0sd_kh?entry=ttu&g_ep=EgoyMDI2MDkxMy4wIKXMDSoASAFQAw%3D%3D)
+
+
+ for a 4,899 m² private plot in **Manole, Municipality of Maritsa, Plovdiv Province, Bulgaria**.
 
 **Cadastral property:** `ПИ 47086.502.1128`
 **Address:** ул. „35-та“, с. Маноле
