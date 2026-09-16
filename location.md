@@ -6,7 +6,7 @@ Possible locations..
 
 >>>1.  Bogdan** — about 49 decares; an old orchard with many trees, fencing, water, irrigation, and an agricultural outbuilding. It aligns much better with my original vision and offers seclusion. The downsides are the distance from Plovdiv and the price—around €49,000.
 
->>>[📍 – Stroevo](https://www.google.com/maps/place/42%C2%B038'35.7%22N+24%C2%B039'35.9%22E/@42.6432569,24.6573871,17z)
+>>>[📍 – Bogdan](https://www.google.com/maps/place/42%C2%B038'35.7%22N+24%C2%B039'35.9%22E/@42.6432569,24.6573871,17z)
 
 >>>[🗐– Bogdan](https://imoti.info/obiava/39501202-prodava-zemedelska-zemya-oblast-plovdiv-s-bogdan)
 
